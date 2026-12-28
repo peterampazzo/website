@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Mop dog, political crisis and squirrels
-lang: it
+lang: en
 ---
 
 The last weekend I went to a &ldquo;house warming party&rdquo;. To what? Yes, I never heard this saying either. It

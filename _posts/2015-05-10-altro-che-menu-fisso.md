@@ -10,16 +10,16 @@ Un mese fa ho chiesto ad Ylva se potessi organizzare una cena per festeggiarmi. 
 
 Il mio trauma, invece, &egrave; stato conciliare un men&ugrave; per vegeteriani, vegani ed induisti e onnivori (con richiesta di avere un po' di carne). Nulla contro queste scelte, ma tutte in una volta e nello stesso tavolo &egrave; da spararsi, soprattutto se vuoi far vedere come funziona una cena in Italia. Non quel buttare tutto sullo stesso piatto senza religione.
 
-<img src="/wp/2015/05/Rplot01.png" alt="Rplot01" width="454" height="359" />
+<img src="/wp/2015/05/Rplot01.png" alt="Grafico delle preferenze alimentari degli invitati alla cena di compleanno" width="454" height="359" />
 
 Eravamo in nove. Purtroppo mancavano un po' di persone, ma in ogni caso &egrave; stato molto divertente. Mi piace essere riuscito a legare in questo anno con svedesi e non, insomma non essermi circondato di soli Italiani.
 
-<img src="/wp/2015/05/map.png" alt="map" width="454" height="359" />
-<img src="/wp/2015/05/Rplot.png" alt="Rplot" width="454" height="359" />
+<img src="/wp/2015/05/map.png" alt="Mappa dei paesi di provenienza degli invitati" width="454" height="359" />
+<img src="/wp/2015/05/Rplot.png" alt="Grafico della distribuzione per nazionalità degli invitati" width="454" height="359" />
 
 Per giunta, Ylva mi aveva&nbsp;consigliato di dire a questi&nbsp;casi umani di portarsi il proprio cibo, ma non me la son proprio sentita. Quindi, ho preso possesso della cucina per pi&ugrave; di un giorno. E via a spignattare. Per antipasto ho fatto pizzette (senza mozzarella per vegani, senza carne per vegetariani). Poi cannelloni ripieni di rag&ugrave; di maiale (ocio alla mucca) e di ricotta, funghi e spinaci, ma non basta&nbsp;Zhiyin mi ha aiutato a fare dei noddles vegani. Gi&agrave; si dichiaravano pieni, ma la tortura non era ancora finita: parmigiana e peperonata di secondo. Infine, tiramis&ugrave; e macedonia.
 
-<img src="/wp/2015/05/cena.png" alt="cena" />
+<img src="/wp/2015/05/cena.png" alt="Piatti preparati per la cena di compleanno" />
 <img src="/wp/2015/05/tavolo.jpg" alt="Tavola prima e durante" />
 
 Uso esponenziale di piatti e bicchieri. Mi &egrave; piaciuto che mi siano stati chiesti i chopstick al posto delle posate e io ho osservato come si potessero mangiare i cannelloni con le bacchette affrontando la forza di gravit&agrave;.
@@ -29,7 +29,7 @@ Insomma, sar&agrave; stato uno sforzo provvedere a cibo per tutti, ma mi sono di
 Dopo aver possesso della casa, ho addirittura preso la macchina di Ylva in prestito. Ho guidato. Ahahahah
 Tuttavia, vi assicuro che guido come un italiano anche qui. Il che significa guardare i pedoni come il nemico.&nbsp;Questo, appunto,&nbsp;il messaggio ricevuto da Ragnar dopo averlo informato che avevo parcheggiato l'auto in garage.
 
-<img src="/wp/2015/05/FullSizeRender.jpg" alt="FullSizeRender" />
+<img src="/wp/2015/05/FullSizeRender.jpg" alt="Messaggio scherzoso di Ragnar dopo il parcheggio dell&apos;auto in garage" />
 
 Siamo stati a Sigtuna, ritenuta la citt&agrave; pi&ugrave; antica della Svezia (980 d.C.). Ahahah
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: A student in Germany
-lang: it
+lang: en
 ---
 
 Ci sto prendendo gusto a condividere con altri studenti all'estero pensieri sull'universit&agrave; e

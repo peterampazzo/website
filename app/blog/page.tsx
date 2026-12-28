@@ -64,12 +64,12 @@ export default function BlogIndexPage() {
                 `/posts/${post.year}/${post.month}/${post.slug.replace(/^\d{4}-\d{2}-\d{2}-/, '')}` : 
                 `/posts/${post.slug}`
               } 
-              className="flex flex-col sm:flex-row sm:justify-between my-5 py-2 px-3 -mx-3 rounded-lg no-underline text-gray-900 hover:bg-yellow-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-yellow-600 transition-colors gap-2 sm:gap-0"
+              className="flex flex-col sm:flex-row sm:justify-between my-5 py-2 px-3 -mx-3 rounded-lg no-underline text-gray-900 hover:bg-yellow-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-amber-700 transition-colors gap-2 sm:gap-4"
             >
-              <span className="text-base sm:text-lg lg:text-xl font-semibold truncate">
+              <span className="text-base sm:text-lg lg:text-xl font-semibold">
                 {post.title.replace(/-/g, ' ').charAt(0).toUpperCase() + post.title.replace(/-/g, ' ').slice(1) || `Untitled`}
               </span>
-              <time dateTime={post.date} className="text-sm sm:text-base font-thin text-gray-600 shrink-0">
+              <time dateTime={post.date} className="text-sm sm:text-base font-normal text-gray-600 shrink-0">
                 {post.date}
               </time>
             </Link>

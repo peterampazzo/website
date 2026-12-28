@@ -10,7 +10,7 @@ corso provengono da paesi esotici come l'India, il Nepal o pi&ugrave; vicini com
 on</em>. &nbsp;I paragoni sono fatti in relazione &nbsp;alle diverse dinamiche e politiche pubbliche per la
 popolazione.
 
-<img src="/wp/2014/10/eddda522054c6583967af8dc9554abd3.jpg" />
+<img src="/wp/2014/10/eddda522054c6583967af8dc9554abd3.jpg" alt="Illustrazione sugli stereotipi legati all&apos;Italia" />
 
 Gi&agrave; alla prima lezione sono uscito allo scoperto come l'italiano casinista: quello che a detta dell'iraniana
 canta mente parla inglese (?), quello che sbaglia orario delle lezioni e la fa sbagliare anche agli altri, quello

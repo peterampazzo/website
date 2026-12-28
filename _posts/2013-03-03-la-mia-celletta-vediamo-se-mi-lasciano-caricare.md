@@ -6,9 +6,9 @@ lang: it
 
 La mia celletta, vediamo se mi lasciano caricare foto!
 
-<img src="/wp/2013/03/tumblr_inline_mj298gTSQe1qz4rgp.jpg" />
+<img src="/wp/2013/03/tumblr_inline_mj298gTSQe1qz4rgp.jpg" alt="La mia stanza nel campus in Cina" />
 
 Oss&igrave;! Ora ha funzionato. :) Credo questo sar&agrave; l&rsquo;unico modo, oltre a skype, per comunicare per il momento.
 Dato che carica che faccio vedere due altre cose: in una foto vedrete come arriva qui la posta [se non sai che qualcuno ti ha scritto, sei fregato], nell&rsquo;altra, invece, la mastodontica library.
 
-<img src="/wp/2013/03/tumblr_inline_mj29golnFs1qz4rgp.jpg" />
+<img src="/wp/2013/03/tumblr_inline_mj29golnFs1qz4rgp.jpg" alt="La posta e la biblioteca del campus universitario" />

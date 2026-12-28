@@ -11,7 +11,7 @@ bella. Sono uno studente mantenuto dai genitori, ma ho la piscina.
 Capite che i conti non tornano.
 Nonna mi aveva detto che per i Toro sarebbe stato un anno fortunato. ;)
 
-<img src="/wp/2015/03/2015-03-08-23.45.18.png" />
+<img src="/wp/2015/03/2015-03-08-23.45.18.png" alt="La vista dal ferry boat verso Nacka a Stoccolma" />
 
 La vista dal ferry boat che mi porta a casa.
 

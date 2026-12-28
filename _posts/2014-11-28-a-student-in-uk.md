@@ -1,7 +1,7 @@
 ---
 layout: post
 title: A student in the UK
-lang: it
+lang: en
 ---
 
 Pare che sia in grado di fare tutto a parte scrivere questo assignment sulle migrazioni. Quindi, eccomi che mi trovo

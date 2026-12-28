@@ -9,8 +9,8 @@ confortevole. Con i soldi arrivati oggi sul conto cinese [se non lo sapeste mi s
 &egrave; smagnetizzata la carta di credito] ho acquistato un paio di cose, fra cui una stuoia che mi permette di
 stare scalzo in camera, senza avere a che fare con il lindo pavimento. Che lusso!
 
-<img src="/wp/2013/03/tumblr_inline_mk0l0pLeW41qz4rgp.jpg" />
+<img src="/wp/2013/03/tumblr_inline_mk0l0pLeW41qz4rgp.jpg" alt="La camera a Guangzhou dopo la sistemazione con la nuova stuoia" />
 
 Il corridoio prima dell&rsquo;intervento. E dopo la sistemazione.
 
-<img src="/wp/2013/03/tumblr_inline_mk0lcr2Axr1qz4rgp.jpg" />
+<img src="/wp/2013/03/tumblr_inline_mk0lcr2Axr1qz4rgp.jpg" alt="Il corridoio della casa prima e dopo la sistemazione" />

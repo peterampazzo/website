@@ -1,7 +1,7 @@
 ---
 layout: post
 title: A student in France
-lang: it
+lang: en
 ---
 
 Per la serie gli Ikki nel mondo (per i non scout, il porcospino de "Il libro della Giungla"), ospito nel mio blog

@@ -6,6 +6,6 @@ lang: it
 
 Tentativi, e scrivo tentativi, di mangiare un grana in Cina conservato in un frigo cinese di dubbia moralit&agrave;.
 
-<img src="/wp/2013/03/tumblr_inline_mk81itukQf1qz4rgp.jpg" />
+<img src="/wp/2013/03/tumblr_inline_mk81itukQf1qz4rgp.jpg" alt="Tentativo di mangiare il grana conservato in Cina" />
 
 Le facce descrivono la temerariet&agrave; del gesto. Sempre pi&ugrave; convinto che la Cina sia &lsquo;odori forti&rsquo;.

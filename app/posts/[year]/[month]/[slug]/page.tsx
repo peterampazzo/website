@@ -86,7 +86,7 @@ export default async function BlogPostPage({ params }: { params: Promise<BlogPos
 
   // Display date in desired format
   return (
-    <article>
+    <article lang={post.lang}>
       <BlogPostingSchema 
         title={post.title}
         description={post.description || `Blog post by Francesco Rampazzo: ${post.title}`}
@@ -102,10 +102,12 @@ export default async function BlogPostPage({ params }: { params: Promise<BlogPos
       <div className="mb-8">
         <Link 
           href="/blog" 
-          className="group inline-flex items-center gap-2 px-5 py-2.5 border border-gray-300 rounded-full text-gray-700 font-medium no-underline hover:border-yellow-500 hover:text-yellow-600 transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-yellow-500"
+          className="group inline-flex items-center gap-2 px-5 py-2.5 border border-gray-300 rounded-full text-gray-700 font-medium no-underline hover:border-amber-700 hover:text-amber-800 transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-amber-700"
         >
           <svg 
-            className="w-4 h-4 transition-transform group-hover:translate-x-0.5" 
+            aria-hidden="true"
+            focusable="false"
+            className="w-4 h-4 transition-transform group-hover:-translate-x-0.5" 
             fill="none" 
             stroke="currentColor" 
             viewBox="0 0 24 24"
@@ -153,6 +155,7 @@ async function getPost(year: string, month: string, slug: string) {
   
   return {
     title: data.title || slug,
+    lang: typeof data.lang === 'string' ? data.lang : undefined,
     content: htmlContent, // This is now a string
     date: formattedDate,
     day, // Include the day for use in metadata

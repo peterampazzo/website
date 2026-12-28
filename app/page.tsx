@@ -1,4 +1,3 @@
-import Link from "next/link"
 import type { Metadata } from "next"
 import PersonSchema from "./components/schema/person-schema"
 import WebsiteSchema from "./components/schema/website-schema"
@@ -32,6 +31,7 @@ export default function Home() {
             target="_blank"
           >
             University of Manchester
+            <span className="sr-only"> (opens in new tab)</span>
           </a>
           , with a PhD in Social Statistics and Demography from the University
           of Southampton. My research combines sociology, demography, and
@@ -51,9 +51,9 @@ export default function Home() {
         </p>
 
         <p>
-          My work has been published in journals such as <i>Demography</i>,{" "}
-          <i>International Migration Review</i>, <i>EPJ Data Science</i>, and{" "}
-          <i>Political Science Research and Methods</i>. It has also been
+          My work has been published in journals such as <cite>Demography</cite>,{" "}
+          <cite>International Migration Review</cite>, <cite>EPJ Data Science</cite>, and{" "}
+          <cite>Political Science Research and Methods</cite>. It has also been
           featured in the{" "}
           <a 
             href="https://www.bbc.co.uk/programmes/w3ct73rf"
@@ -61,6 +61,7 @@ export default function Home() {
             target="_blank"
           >
             BBC
+            <span className="sr-only"> (opens in new tab)</span>
           </a>
           ,{" "}
           <a 
@@ -69,6 +70,7 @@ export default function Home() {
             target="_blank"
           >
             The Times
+            <span className="sr-only"> (opens in new tab)</span>
           </a>
           ,{" "}
           <a 
@@ -77,6 +79,7 @@ export default function Home() {
             target="_blank"
           >
             Sky News
+            <span className="sr-only"> (opens in new tab)</span>
           </a>
           , and the{" "}
           <a 
@@ -85,16 +88,19 @@ export default function Home() {
             target="_blank"
           >
             Daily Mail
+            <span className="sr-only"> (opens in new tab)</span>
           </a>
           .
         </p>
 
         <div className="text-center mt-10">
-          <Link 
+          <a 
             href="/assets/Francesco-Rampazzo-CV.pdf"
-            className="group inline-flex items-center gap-2 px-5 py-2.5 border border-gray-300 rounded-full text-gray-700 font-medium no-underline hover:border-yellow-500 hover:text-yellow-600 transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-yellow-500"
+            className="group inline-flex items-center gap-2 px-5 py-2.5 border border-gray-300 rounded-full text-gray-700 font-medium no-underline hover:border-amber-700 hover:text-amber-800 transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-amber-700"
           >
             <svg 
+              aria-hidden="true"
+              focusable="false"
               className="w-4 h-4 transition-transform group-hover:-translate-y-0.5" 
               fill="none" 
               stroke="currentColor" 
@@ -103,7 +109,8 @@ export default function Home() {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
             </svg>
             Curriculum Vitae
-          </Link>
+            <span className="sr-only"> (PDF)</span>
+          </a>
         </div>
       </div>
     </div>
