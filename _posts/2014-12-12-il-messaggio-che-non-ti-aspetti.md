@@ -32,5 +32,5 @@ dall'Universit&agrave; gli studenti statunitensi, per&ograve; c'&egrave; da impa
 Magari ci sveglieremo e ricominceremo ad attrarre studenti e ricercatori. Per il momento, Mr Coughlin ti sei messo in
 un bel guaio!
 &nbsp;
-Il blog del suddetto: <a href="http://www.josephcoughlin.com">www.josephcoughlin.com</a>
+Il blog del suddetto: <a href="https://www.josephcoughlin.com">www.josephcoughlin.com</a>
 &nbsp;

@@ -4,8 +4,37 @@ import matter from 'gray-matter'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { marked } from 'marked'
+import sanitizeHtml from 'sanitize-html'
 import type { Metadata } from 'next'
 import BlogPostingSchema from '../../../../components/schema/blog-posting-schema'
+
+export const dynamicParams = false
+
+const SANITIZE_OPTIONS: sanitizeHtml.IOptions = {
+  allowedTags: sanitizeHtml.defaults.allowedTags.concat(['img', 'iframe']),
+  allowedAttributes: {
+    ...sanitizeHtml.defaults.allowedAttributes,
+    img: ['src', 'alt', 'width', 'height', 'title'],
+    iframe: ['src', 'title', 'width', 'height', 'allow', 'allowfullscreen', 'style'],
+    div: ['style'],
+    a: ['href', 'name', 'target', 'rel', 'title'],
+  },
+  allowedStyles: {
+    div: {
+      padding: [/^\d+(\.\d+)?%\s+0\s+0\s+0$/],
+      position: [/^relative$/],
+    },
+    iframe: {
+      position: [/^absolute$/],
+      top: [/^0$/],
+      left: [/^0$/],
+      width: [/^100%$/],
+      height: [/^100%$/],
+    },
+  },
+  allowedIframeHostnames: ['player.vimeo.com'],
+  allowedSchemes: ['http', 'https', 'mailto'],
+}
 
 // In newer versions of marked, it returns a Promise
 // This helper function handles both synchronous and asynchronous versions
@@ -13,11 +42,11 @@ async function parseMarkdown(content: string): Promise<string> {
   try {
     const result = marked(content);
     // If marked returns a promise
-    if (result && typeof result === 'object' && 'then' in result) {
-      return await result;
-    }
-    // If marked returns a string directly
-    return result as string;
+    const rawHtml =
+      result && typeof result === 'object' && 'then' in result
+        ? await result
+        : (result as string);
+    return sanitizeHtml(rawHtml, SANITIZE_OPTIONS);
   } catch (error) {
     console.error('Error parsing markdown:', error);
     return '';
@@ -121,14 +150,20 @@ export default async function BlogPostPage({ params }: { params: Promise<BlogPos
 }
 
 async function getPost(year: string, month: string, slug: string) {
+  if (!/^\d{4}$/.test(year) || !/^\d{2}$/.test(month) || !/^[a-zA-Z0-9-]+$/.test(slug)) {
+    return null
+  }
+
   // Find matching file with the format YYYY-MM-DD-slug.md
   const postsDir = path.join(process.cwd(), '_posts')
   const files = fs.readdirSync(postsDir)
   
-  // Look for any file that starts with year-month and contains the slug
+  const prefix = `${year}-${month}-`
+  const suffix = `-${slug}.md`
   const matchingFile = files.find(file => {
-    const pattern = new RegExp(`^${year}-${month}-\\d{2}-${slug}\\.md$`)
-    return pattern.test(file)
+    if (!file.startsWith(prefix) || !file.endsWith(suffix)) return false
+    const dayPart = file.slice(prefix.length, file.length - suffix.length)
+    return /^\d{2}$/.test(dayPart)
   })
   
   if (!matchingFile) return null

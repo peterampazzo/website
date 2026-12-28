@@ -23,7 +23,7 @@ At the party I talked a lot. I have this problem indeed: in thirty minutes I can
 one weird&nbsp;talks. So, I started discussing if the swedish squirrels go or not in hibernation. There were
 different ideas that night, so now I googled it and <strong><span style="color: #2a2a2a; font-size: medium;">"No,
 squirrels do not hibernate, but they do sleep a lot!"&nbsp;</span></strong>[I found the answer in this
-website:&nbsp;http://www.squirrelnutrition.com/blog/do-squirrels-hibernate (I'm really afraid of PLAGIARISM also
+website:&nbsp;https://www.squirrelnutrition.com/blog/do-squirrels-hibernate (I'm really afraid of PLAGIARISM also
 here)].
 Then, I made the conversation converge&nbsp;on the political crisis of the Swedish government [<strong>this was the
 clever one</strong>]. Swedes are really proud to be the forerunner in the demographic and family transitions,
@@ -35,11 +35,11 @@ tagged like neo-fascist party. One of the Swedes that night said that he is disa
 [pare detta da un'italiano questa frase] and it is an easier and also unpredictable solution this one of new
 election. We will see!
 More details on:
--&nbsp;http://www.thelocal.se/20141208/sweden-prepares-for-frosty-election-campaign
--&nbsp;http://www.dailymail.co.uk/news/article-2858854/Swedish-government-faces-ouster-Parliament-vote.html
--&nbsp;http://www.lemonde.fr/europe/article/2014/12/04/suede-l-extreme-droite-fait-chuter-le-gouvernement_4534023_3214.html
+-&nbsp;https://www.thelocal.se/20141208/sweden-prepares-for-frosty-election-campaign
+-&nbsp;https://www.dailymail.co.uk/news/article-2858854/Swedish-government-faces-ouster-Parliament-vote.html
+-&nbsp;https://www.lemonde.fr/europe/article/2014/12/04/suede-l-extreme-droite-fait-chuter-le-gouvernement_4534023_3214.html
 
--&nbsp;http://www.lastampa.it/2014/12/03/esteri/svezia-non-passa-la-finanziaria-il-governo-chiede-elezioni-anticipate-B6fROxXCW8RMaJmXUvc1NI/pagina.html
+-&nbsp;https://www.lastampa.it/2014/12/03/esteri/svezia-non-passa-la-finanziaria-il-governo-chiede-elezioni-anticipate-B6fROxXCW8RMaJmXUvc1NI/pagina.html
 
 And last but not least, I presented to many nationalities the so called mop dog or "mocio dog".
 Be grateful.

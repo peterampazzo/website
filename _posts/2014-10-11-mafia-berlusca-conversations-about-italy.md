@@ -22,7 +22,7 @@ stati, ma, come immaginavo, non &egrave; stato facile per loro che parlano ingle
 in Italia. Solo nei luoghi pi&ugrave; turistici&nbsp;trovano informazioni in inglese e qualcuno che lo parli. Un
 peccato. I treni sono un altro tasto dolente e lo posso capire: stento ancora io ad usare velocemente le macchinette
 per acquistare i biglietti dei treni alla Stazione, ma &egrave; possibile che loro siano pi&ugrave; svegli di me.
-Tanto per cambiare in Stazione a Padova avevo bloccato la Carta di Credito. Strano! [Leggi:&nbsp;<a href="http://bit.ly/ccredito">bit.ly/ccredito</a>]
+Tanto per cambiare in Stazione a Padova avevo bloccato la Carta di Credito. Strano! [Leggi:&nbsp;<a href="/posts/2014/09/carte-di-credito">Carte di credito</a>]
 In breve, le conversazioni pi&ugrave; recenti sono state legate alla Moto Guzzi di uno svedese, che vuole offrire a
 me ed un'altra italiana del caff&egrave; Lavazza fatto con la sua moca Bialetti. Il nepalese, invece, mi chiede
 consigli sui sughi per condire la pasta e su quali citt&agrave; visitare in estate. Ah, questa &egrave; una perla:
